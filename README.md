@@ -1,34 +1,14 @@
-# Datasets
+# Brazilian forum conversations
 
-This page list the datasets created using MCCD and Miner-XenForo.
+[Miner-XenForo](https://github.com/MatheusFerraroni/miner-xenforo) uses quoted replies to reconstruct conversations within a forum thread. [MCCD](https://github.com/MatheusFerraroni/MCCD) describes the method and links to the paper.
 
-[MCCD.](https://github.com/Ze-Carioca-Team/MCCD)
+The files live on the Unicamp server. For a first look, choose `conversations_min.zip` in either the [Adrenaline directory](https://www.lrc.ic.unicamp.br/~ferraroni/datasets/adrenaline/) or the [OuterSpace directory](https://www.lrc.ic.unicamp.br/~ferraroni/datasets/outerspace/).
 
-[Miner-XenForo.](https://github.com/matheusferraroni/miner-xenforo)
+| Contents | Filename | Adrenaline | OuterSpace |
+|---|---|---:|---:|
+| Sample conversations | `conversations_min.zip` | 31 MB | 29 MB |
+| Thread sizes and message lengths | `clear_cache.csv` | 76 MB | 137 MB |
+| Reconstructed conversations | `conversations.zip` | 71 GB | 5.4 GB |
+| Original threads | `forum.adrenaline.com.br.zip` or `forum.outerspace.com.br.zip` | 2.0 GB | 4.5 GB |
 
-## Adrenaline
-
-<center>Files description</center>
-
-|File|Size|Description| 
-|--|--|--| 
-|clear_cache.csv|76 mb|Summary with thread size and message lengths.|
-|conversations.zip|71 gb|Clean and processed dataset with identified conversations.|
-|conversations_min.zip|31 mb|Conversation Samples.|
-|forum.adrenaline.com.br.zip|2.0 gb|Unprocessed dataset.|
-
-
-[Access here.](http://www.lrc.ic.unicamp.br/~ferraroni/datasets/adrenaline/)
-
-## OuterSpace
-
-<center>Files description</center>
-
-|File|Size|Description| 
-|--|--|--| 
-|clear_cache.csv|137 mb|Summary with thread size and message lengths.|
-|conversations.zip|5.4 gb|Clean and processed dataset with identified conversations.|
-|conversations_min.zip|29 mb|Conversation Samples.|
-|forum.outerspace.com.br.zip|4.5 gb|Unprocessed dataset.|
-
-[Access here.](http://www.lrc.ic.unicamp.br/~ferraroni/datasets/outerspace/)
+Sizes are approximate figures from the original catalog. Different reply paths can share messages, so take care when splitting conversations into training and evaluation sets. Review forum terms and check for personal information before quoting or redistributing text.
